@@ -35,19 +35,19 @@ cd User-management
 
 ```
 
-# Step 2:- Run both frontend and backend
+## Step 2:- Run both frontend and backend
 
 /frontend
 /backend
 
 
-# Step 3: Install dependencies
+## Step 3: Install dependencies
 
 ```bash
 npm install
 ```
 
-# Step 4 :- Start Frontend Server
+## Step 4 :- Start Frontend Server
 
 ```bash
 cd frontend
@@ -56,7 +56,7 @@ npm start
 ```
 
 
-# Step 4 :- Start Backend Server
+## Step 4 :- Start Backend Server
 
 ```bash
 cd backend
